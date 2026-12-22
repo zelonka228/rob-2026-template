@@ -1,0 +1,4 @@
+kp,status,time_s,final_x_cm,final_y_cm,gps_path_cm,samples,clipped_pct,mean_abs_error,side_switches
+0.50,finish,28.329,-0.85,85.86,261.43,404,0.00,19.51,13
+1.50,finish,23.370,-0.68,85.27,221.71,263,0.00,5.94,6
+3.00,timeout,120.053,-2065.00,-2136.49,2984.08,1410,95.32,48.03,44
