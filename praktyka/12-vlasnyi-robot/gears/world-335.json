@@ -1,0 +1,264 @@
+{
+  "worldName": "custom",
+  "options": {
+    "groundType": "none",
+    "imageURL": "textures/maps/custom.png",
+    "wall": false,
+    "startPos": "center",
+    "startPosXYZStr": "-36,-36,0",
+    "startRotStr": "90",
+    "timer": "none",
+    "objects": [
+      {
+        "type": "box",
+        "position": [
+          0,
+          0,
+          -1
+        ],
+        "size": [
+          112,
+          112,
+          2
+        ],
+        "color": "#F0F2EE",
+        "physicsOptions": {
+          "mass": 0,
+          "friction": 1,
+          "restitution": 0
+        }
+      },
+      {
+        "type": "box",
+        "position": [
+          -36,
+          -36,
+          7.6
+        ],
+        "size": [
+          4,
+          4,
+          3
+        ],
+        "color": "#FFB624",
+        "physicsOptions": {
+          "mass": 12,
+          "friction": 0.8,
+          "restitution": 0,
+          "dampLinear": 0.05,
+          "dampAngular": 0.15
+        }
+      },
+      {
+        "type": "box",
+        "position": [
+          -36,
+          -36,
+          0.031
+        ],
+        "size": [
+          20,
+          20,
+          0.04
+        ],
+        "color": "#7BCBEE",
+        "physicsOptions": "false"
+      },
+      {
+        "type": "box",
+        "position": [
+          36,
+          -36,
+          0.031
+        ],
+        "size": [
+          20,
+          20,
+          0.04
+        ],
+        "color": "#2AB169",
+        "physicsOptions": "false"
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          -36,
+          0.031
+        ],
+        "size": [
+          36,
+          36,
+          0.04
+        ],
+        "color": "#D82D32",
+        "physicsOptions": "false"
+      },
+      {
+        "type": "box",
+        "position": [
+          36,
+          36,
+          0.031
+        ],
+        "size": [
+          36,
+          36,
+          0.04
+        ],
+        "color": "#D82D32",
+        "physicsOptions": "false"
+      },
+      {
+        "type": "box",
+        "position": [
+          -25,
+          -36,
+          0.063
+        ],
+        "size": [
+          4,
+          22,
+          0.04
+        ],
+        "color": "#F11923",
+        "physicsOptions": "false"
+      },
+      {
+        "type": "box",
+        "position": [
+          25,
+          -36,
+          0.063
+        ],
+        "size": [
+          4,
+          22,
+          0.04
+        ],
+        "color": "#F11923",
+        "physicsOptions": "false"
+      },
+      {
+        "type": "box",
+        "position": [
+          36,
+          12,
+          0.063
+        ],
+        "size": [
+          22,
+          4,
+          0.04
+        ],
+        "color": "#F11923",
+        "physicsOptions": "false"
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          -18,
+          4
+        ],
+        "size": [
+          36,
+          2,
+          8
+        ],
+        "color": "#47586B",
+        "physicsOptions": "fixed"
+      },
+      {
+        "type": "box",
+        "position": [
+          -18,
+          36,
+          4
+        ],
+        "size": [
+          2,
+          36,
+          8
+        ],
+        "color": "#47586B",
+        "physicsOptions": "fixed"
+      },
+      {
+        "type": "box",
+        "position": [
+          18,
+          36,
+          4
+        ],
+        "size": [
+          2,
+          36,
+          8
+        ],
+        "color": "#47586B",
+        "physicsOptions": "fixed"
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          -55,
+          4
+        ],
+        "size": [
+          112,
+          2,
+          8
+        ],
+        "color": "#47586B",
+        "physicsOptions": "fixed"
+      },
+      {
+        "type": "box",
+        "position": [
+          0,
+          55,
+          4
+        ],
+        "size": [
+          112,
+          2,
+          8
+        ],
+        "color": "#47586B",
+        "physicsOptions": "fixed"
+      },
+      {
+        "type": "box",
+        "position": [
+          -55,
+          0,
+          4
+        ],
+        "size": [
+          2,
+          108,
+          8
+        ],
+        "color": "#47586B",
+        "physicsOptions": "fixed"
+      },
+      {
+        "type": "box",
+        "position": [
+          55,
+          0,
+          4
+        ],
+        "size": [
+          2,
+          108,
+          8
+        ],
+        "color": "#47586B",
+        "physicsOptions": "fixed"
+      }
+    ]
+  }
+}

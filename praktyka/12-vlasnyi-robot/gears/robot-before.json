@@ -1,0 +1,122 @@
+{
+  "name": "delivery335",
+  "shortDescription": "3-3-5 cargo carrier",
+  "longDescription": "Cargo tray, GPS and gyro",
+  "longerDescription": "<p>Ports: A/B wheels, in1 gyro, in2 GPS, optional in3 downward colour.</p>",
+  "thumbnail": "",
+  "bodyHeight": 4,
+  "bodyWidth": 14,
+  "bodyLength": 16,
+  "wheels": true,
+  "wheelDiameter": 5.6,
+  "wheelWidth": 0.8,
+  "wheelToBodyOffset": 0.2,
+  "bodyEdgeToWheelCenterY": 1,
+  "bodyEdgeToWheelCenterZ": 2,
+  "bodyMass": 1000,
+  "wheelMass": 200,
+  "casterMass": 0,
+  "caster": true,
+  "wheelFriction": 10,
+  "bodyFriction": 0,
+  "casterFriction": 0,
+  "color": "#2888AC",
+  "imageType": "all",
+  "imageURL": "",
+  "components": [
+    {
+      "type": "GyroSensor",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "options": null
+    },
+    {
+      "type": "GPSSensor",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "options": null
+    },
+    {
+      "type": "Box",
+      "position": [
+        -2.8,
+        3.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 0.7,
+        "height": 2.2,
+        "depth": 6.3,
+        "color": "344E60"
+      }
+    },
+    {
+      "type": "Box",
+      "position": [
+        2.8,
+        3.1,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 0.7,
+        "height": 2.2,
+        "depth": 6.3,
+        "color": "344E60"
+      }
+    },
+    {
+      "type": "Box",
+      "position": [
+        0,
+        3.1,
+        -2.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 4.9,
+        "height": 2.2,
+        "depth": 0.7,
+        "color": "344E60"
+      }
+    },
+    {
+      "type": "Box",
+      "position": [
+        0,
+        3.1,
+        2.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 4.9,
+        "height": 2.2,
+        "depth": 0.7,
+        "color": "344E60"
+      }
+    }
+  ]
+}

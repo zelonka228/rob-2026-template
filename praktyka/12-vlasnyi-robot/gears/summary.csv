@@ -1,0 +1,7 @@
+run,mission_success,time_s,body_path_cm,cargo_goal_error_cm,robot_zone_frames,cargo_zone_frames,red_RGB
+before-1,ні,6.48,70.6,1.92,103,77,—
+before-2,ні,6.61,70.6,1.81,103,79,—
+before-3,ні,6.47,70.8,1.74,126,95,—
+after-1,так,32.33,193.8,2.12,0,0,231/38/50
+after-2,так,35.5,191.7,1.45,0,0,241/25/35
+after-3,так,24.62,191.5,2.03,0,0,241/25/35
