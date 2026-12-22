@@ -1,17 +1,17 @@
-"""
-Робота 10 — слідування за лінією в Webots. Заготовка.
+"""Робота 11. П-регулятор слідування за лінією для e-puck у Webots R2025a.
 
-Що вже є: мотори в режимі швидкості, три датчики підлоги, помилка й пам'ять
-про бік, де лінію бачили востаннє, підсумок прогону.
-Що робите ви: PORIH (крок 3) і регулятор у позначеному місці (крок 4).
-Вивід — у консолі Webots, унизу вікна.
+За замовчуванням запускається KP=0.005. Для відтворення серії змініть KP
+і скиньте симуляцію. У пакетному режимі KP можна задати через змінну LAB11_KP,
+а шлях до додаткового CSV з телеметрією — через LAB11_TRACE.
 """
+import csv
+import os
 from controller import Robot
 
 TIMESTEP = 32     # мс, крок світу
 BAZA = 1.3        # рад/с — базова швидкість; максимум e-puck 6.28
-KP = 0.0          # ← крок 4: підібрати
-PORIH = 500       # ← крок 3: свій поріг; менше — під датчиком чорне
+KP = float(os.environ.get("LAB11_KP", "0.005"))  # рад/с на одиницю помилки
+PORIH = 573       # (300 + 846) / 2; менше — під датчиком чорне
 CHAS = 60         # с модельного часу на один прогін
 MAX = 6.28        # рад/с — більше мотор e-puck не дасть
 R = 0.0205        # м — радіус колеса e-puck
@@ -38,6 +38,12 @@ krokiv = 0
 bez_linii = 0
 ostannya = 0.0
 
+trace = None
+if os.environ.get("LAB11_TRACE"):
+    trace = open(os.environ["LAB11_TRACE"], "w", newline="", encoding="utf-8")
+    out = csv.writer(trace)
+    out.writerow(["step", "t_s", "gs0", "gs1", "gs2", "outside", "err", "v_l", "v_p", "enc_l", "enc_p"])
+
 while robot.step(TIMESTEP) != -1:
     krokiv += 1
     livo, centr, pravo = [s.getValue() for s in gs]
@@ -52,15 +58,20 @@ while robot.step(TIMESTEP) != -1:
         bez_linii += 1                       # крутимося туди, де бачили її востаннє
         pomylka = 600.0 if ostannya >= 0 else -600.0
 
-    # ─── крок 4: ваш регулятор — дві швидкості з BAZA, KP і pomylka ───
-    v_l = BAZA
-    v_p = BAZA
-    # ──────────────────────────────────────────────────────────────────
+    # Лінія праворуч: ліве колесо має обертатися швидше.
+    v_l = BAZA + KP * pomylka
+    v_p = BAZA - KP * pomylka
 
     v_l = max(-MAX, min(MAX, v_l))
     v_p = max(-MAX, min(MAX, v_p))
     livyi.setVelocity(v_l)
     pravyi.setVelocity(v_p)
+
+    if trace:
+        out.writerow([krokiv, round(robot.getTime(), 3), round(livo, 3), round(centr, 3),
+                      round(pravo, 3), int(min(livo, centr, pravo) >= PORIH),
+                      round(pomylka, 3), round(v_l, 5), round(v_p, 5),
+                      round(enk[0].getValue(), 6), round(enk[1].getValue(), 6)])
 
     if robot.getTime() >= CHAS:
         livyi.setVelocity(0)
@@ -69,3 +80,6 @@ while robot.step(TIMESTEP) != -1:
         print("ПІДСУМОК: KP = %.4f, BAZA = %.2f — без лінії %.1f %% кроків, шлях %.2f м"
               % (KP, BAZA, bez_linii * 100.0 / krokiv, shlyakh))
         break
+
+if trace:
+    trace.close()
