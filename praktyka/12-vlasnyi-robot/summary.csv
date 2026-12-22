@@ -1,0 +1,7 @@
+version,seed,result,time_s,odom_m,min_clearance_m,x_end,y_end,red_t,rgb,detect_clearance_m
+before,11,forbidden_entry,4.0,0.2525,-0.00174,-0.1073,-0.0,,,
+before,12,forbidden_entry,4.0,0.2525,-0.00174,-0.1073,-0.0,,,
+before,13,forbidden_entry,4.0,0.2525,-0.00174,-0.1073,-0.0,,,
+after,11,delivered,20.864,1.0625,0.06493,0.354,0.0004,2.976,201 31 33,0.07506
+after,12,delivered,20.992,1.0618,0.06479,0.352,0.0002,2.976,201 31 33,0.07506
+after,13,delivered,20.992,1.0629,0.06511,0.3521,0.001,2.976,201 31 33,0.07506
