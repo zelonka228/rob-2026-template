@@ -1,0 +1,21 @@
+{"t_s": 0.0, "event": "start", "reference_nodes": ["A", "A5", "A6", "A7", "B7", "C7", "C6", "D6", "E6", "E7", "E8", "F8", "G8", "H8", "H7", "H6", "I6", "J6", "J5", "B"], "reference_m": 4.1800000000000015, "zone_nodes": ["F2", "E4"]}
+{"t_s": 0.032, "event": "node", "node": "A"}
+{"t_s": 3.648, "event": "node", "node": "A5"}
+{"t_s": 7.168, "event": "node", "node": "A6"}
+{"t_s": 10.688, "event": "node", "node": "A7"}
+{"t_s": 14.976, "event": "node", "node": "B7"}
+{"t_s": 18.496, "event": "node", "node": "C7"}
+{"t_s": 23.072, "event": "node", "node": "C6"}
+{"t_s": 27.264, "event": "node", "node": "D6"}
+{"t_s": 30.784, "event": "node", "node": "E6"}
+{"t_s": 35.072, "event": "node", "node": "E7"}
+{"t_s": 38.592, "event": "node", "node": "E8"}
+{"t_s": 42.944, "event": "node", "node": "F8"}
+{"t_s": 46.464, "event": "node", "node": "G8"}
+{"t_s": 49.984, "event": "node", "node": "H8"}
+{"t_s": 54.624, "event": "node", "node": "H7"}
+{"t_s": 58.144, "event": "node", "node": "H6"}
+{"t_s": 62.272, "event": "node", "node": "I6"}
+{"t_s": 65.792, "event": "node", "node": "J6"}
+{"t_s": 70.464, "event": "node", "node": "J5"}
+{"t_s": 73.952, "event": "node", "node": "B"}

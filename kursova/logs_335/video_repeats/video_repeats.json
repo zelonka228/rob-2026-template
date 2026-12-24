@@ -1,0 +1,36 @@
+[
+  {
+    "log_path": "01_normal_20261224_125653_627617",
+    "trial": 1,
+    "configuration": "I",
+    "time_s": 74.144,
+    "judge_result": "delivered",
+    "red_detected": [],
+    "excluded_from_main_10": true
+  },
+  {
+    "log_path": "02_normal_20261224_125746_574663",
+    "trial": 2,
+    "configuration": "II",
+    "time_s": 74.272,
+    "judge_result": "delivered",
+    "red_detected": [
+      {
+        "t_s": 0.256,
+        "event": "red_detected",
+        "at": "A",
+        "rejected": "B4",
+        "rgb": [
+          199,
+          30,
+          32
+        ],
+        "blocked": [
+          "B4",
+          "F2"
+        ]
+      }
+    ],
+    "excluded_from_main_10": true
+  }
+]

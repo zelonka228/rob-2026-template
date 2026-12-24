@@ -1,0 +1,1 @@
+Auxiliary Windows manual start used for trial 4. Stored for audit, not directly runnable here because its paths refer to the original Desktop layout. It only changes Webots launch mode from pause to fast and watches the judge's result; controller, graph, thresholds, preset, seed and offset are unchanged. See launch_mode.json in the respective log folder.

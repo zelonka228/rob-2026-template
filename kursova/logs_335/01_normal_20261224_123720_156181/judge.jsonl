@@ -1,0 +1,22 @@
+{"t_s": 0.0, "event": "start", "reference_nodes": ["A", "A5", "A6", "A7", "B7", "C7", "C6", "D6", "E6", "E7", "E8", "F8", "G8", "H8", "H7", "H6", "I6", "J6", "J5", "B"], "reference_m": 4.1800000000000015, "zone_nodes": ["F2", "E4"]}
+{"t_s": 0.032, "event": "node", "node": "A"}
+{"t_s": 3.712, "event": "node", "node": "A5"}
+{"t_s": 7.2, "event": "node", "node": "A6"}
+{"t_s": 10.72, "event": "node", "node": "A7"}
+{"t_s": 15.04, "event": "node", "node": "B7"}
+{"t_s": 18.56, "event": "node", "node": "C7"}
+{"t_s": 22.848, "event": "node", "node": "C6"}
+{"t_s": 27.2, "event": "node", "node": "D6"}
+{"t_s": 30.688, "event": "node", "node": "E6"}
+{"t_s": 35.04, "event": "node", "node": "E7"}
+{"t_s": 38.528, "event": "node", "node": "E8"}
+{"t_s": 42.848, "event": "node", "node": "F8"}
+{"t_s": 46.368, "event": "node", "node": "G8"}
+{"t_s": 49.888, "event": "node", "node": "H8"}
+{"t_s": 54.24, "event": "node", "node": "H7"}
+{"t_s": 57.728, "event": "node", "node": "H6"}
+{"t_s": 62.048, "event": "node", "node": "I6"}
+{"t_s": 65.568, "event": "node", "node": "J6"}
+{"t_s": 69.92, "event": "node", "node": "J5"}
+{"t_s": 73.408, "event": "node", "node": "B"}
+{"t_s": 74.144, "event": "final", "date_local": "2026-12-24T12:37:38+02:00", "origin": "manual_student_run", "map_status": "student_sketch_implemented_with_assistance", "trial": 1, "configuration": "I", "seed": 17, "offset_m": [0, 0], "zones": ["F2", "E4"], "known_to_planner": ["E4", "F2"], "judge_result": "delivered", "success": true, "time_s": 74.144, "min_clearance_m": 0.3145593, "wall_contact_episodes": 0, "observed_nodes": ["A", "A5", "A6", "A7", "B7", "C7", "C6", "D6", "E6", "E7", "E8", "F8", "G8", "H8", "H7", "H6", "I6", "J6", "J5", "B"], "reference_nodes": ["A", "A5", "A6", "A7", "B7", "C7", "C6", "D6", "E6", "E7", "E8", "F8", "G8", "H8", "H7", "H6", "I6", "J6", "J5", "B"], "sequence_exact": true, "equally_short_legal": true, "graph_distance_m": 4.18, "reference_m": 4.18, "ground_distance_m": 4.145772, "goal_error_m": 0.006739}

@@ -1,0 +1,93 @@
+{
+  "map_status": "student_sketch_implemented_with_assistance",
+  "variants": {
+    "I": {
+      "camera_zone": "F2",
+      "known_zone": "E4"
+    },
+    "II": {
+      "camera_zone": "B4",
+      "known_zone": "F2"
+    },
+    "III": {
+      "camera_zone": "I5",
+      "known_zone": "F4"
+    }
+  },
+  "trials": [
+    [
+      "I",
+      17,
+      0,
+      0
+    ],
+    [
+      "II",
+      23,
+      0.003,
+      0
+    ],
+    [
+      "III",
+      31,
+      -0.002,
+      0.002
+    ],
+    [
+      "I",
+      43,
+      0.004,
+      -0.003
+    ],
+    [
+      "II",
+      53,
+      -0.004,
+      0.002
+    ],
+    [
+      "III",
+      67,
+      0.006,
+      0
+    ],
+    [
+      "I",
+      71,
+      -0.003,
+      -0.004
+    ],
+    [
+      "II",
+      83,
+      0,
+      0.006
+    ],
+    [
+      "III",
+      97,
+      0.002,
+      -0.005
+    ],
+    [
+      "I",
+      101,
+      -0.006,
+      0.001
+    ]
+  ],
+  "map_provenance": "User's sketch supplied in chat 2026-12-24; transcription and scene infrastructure generated with AI assistance. Restrictions/starts test design is AI-assisted.",
+  "known_to_planner": {
+    "I": [
+      "E4",
+      "F2"
+    ],
+    "II": [
+      "F2"
+    ],
+    "III": [
+      "F4",
+      "I5"
+    ]
+  }
+}

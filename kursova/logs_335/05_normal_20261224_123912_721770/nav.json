@@ -1,0 +1,1 @@
+{"known_zones": ["F2"], "mode": "normal", "parameters": {"speed_m_s": 0.073, "rgb_red_min": 78, "rgb_red_ratio": 1.65, "consecutive_red_frames": 2, "comment": "Controller calibration settings. If changed for your scene, note the reason and separate pre/post series."}}

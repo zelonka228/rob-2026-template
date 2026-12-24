@@ -1,0 +1,21 @@
+{
+  "trial": 6,
+  "config": "III",
+  "seed": 67,
+  "offset_m": [
+    0.006,
+    0
+  ],
+  "zones": {
+    "camera_zone": "I5",
+    "known_zone": "F4"
+  },
+  "origin": "manual_student_run",
+  "interactive": true,
+  "map_status": "student_sketch_implemented_with_assistance",
+  "fault": "normal",
+  "known_to_planner": [
+    "F4",
+    "I5"
+  ]
+}

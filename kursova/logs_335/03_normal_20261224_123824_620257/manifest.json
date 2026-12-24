@@ -1,0 +1,15 @@
+{
+  "host": "Windows",
+  "date_local": "2026-12-24T12:38:25.054807+02:00",
+  "origin": "manual_student_run",
+  "sha256": {
+    "graph.json": "4a5f25b0078369b22f4c95a2e102f332c2d6e2b9b68fd4b04869393618a1678c",
+    "scenarios.json": "559ca79776150ddd22d1d08cbc848a497971f4a7087218d33eb5dcedde104b1f",
+    "parameters.json": "3e2f6c113f9ceb2d4fa8989c0a296c468d6ee15769448ea37f97ea9b37690501",
+    "run.py": "4753500c8f80e81abf4cf0b9bcee61bab306a6c6a8c24056fa6d2ba12bd83cdf",
+    "model.py": "e4c341311dd5027b2b6092b29b88b858f9b2a3d977a73b6d40042fdae17a01de",
+    "controllers\\courier\\courier.py": "40224667aeac21a90314050e761acfadd4949b83aee2b7a00f0f9d1a29ed9171",
+    "controllers\\referee\\referee.py": "8743bc7ca09effd65436540d5aae468dc8d6754867ae2b7de06b0c760e5d1234"
+  },
+  "scene_sha256": "cc89e4e362fdffb4037b834bcc2f9e721128966dd44065f08bd49a6990dee367"
+}

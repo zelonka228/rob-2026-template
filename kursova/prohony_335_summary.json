@@ -1,0 +1,16 @@
+{
+  "planned": 10,
+  "n": 10,
+  "successes": 9,
+  "success_fraction": 0.9,
+  "mean_time_all_s": 79.936,
+  "mean_time_success_s": 72.14933333333335,
+  "missing_trial_ids": [],
+  "interrupted_without_verdict": 4,
+  "config_distribution": {
+    "I": 4,
+    "II": 3,
+    "III": 3
+  },
+  "note": "Only completed independent judge verdicts are included. Interrupted attempts retained unchanged in interrupted/. No assistant engineering data counted. Student's manual runs use AI-assisted code and student's sketch."
+}
